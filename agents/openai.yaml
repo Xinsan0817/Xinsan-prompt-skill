@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xinsan Prompt Skill"
+  short_description: "按需求撰写、诊断、优化并评测可复用的高质量 Prompt"
+  default_prompt: "使用 $xinsan-prompt-skill 根据我的需求撰写高质量 Prompt，或诊断并优化现有 Prompt。"
